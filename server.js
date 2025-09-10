@@ -106,7 +106,7 @@ app.post("/revenues", (req, res) => {
     console.log("Rows with IDs:", rowsWithIds);
 
     // Save the data directly into MongoDB
-    Revenue.insertMany(rowsWithIds, { ordered: false })
+    Revenue.insertMany(rowsWithIds, { ordered: false,maxTimeMS: 30000})
       .then((saved) => {
         console.log("Successfully saved data:", saved.length, "records");
         res
@@ -158,7 +158,7 @@ app.post("/georevenues", (req, res) => {
     console.log("Rows with IDs:", rowsWithIds);
 
     // Save the data directly into MongoDB
-    GeoRevenue.insertMany(rowsWithIds, { ordered: false })
+    GeoRevenue.insertMany(rowsWithIds, { ordered: false, maxTimeMS: 30000 })
       .then((saved) => {
         console.log("Successfully saved data:", saved.length, "records");
         res
