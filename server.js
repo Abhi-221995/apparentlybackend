@@ -6,7 +6,7 @@ const port = 3003;
 
 const mongoUri =
   process.env.MONGODB_URI ||
-  "mongodb+srv://user_123:user_123@cluster0.qbuuhrc.mongodb.net/revenue1";
+  "mongodb+srv://abhinav_db_user:3K25Pngz5qCtFVTX@cluster0.depowrp.mongodb.net/revenue1";
 
 mongoose
   .connect(mongoUri)
