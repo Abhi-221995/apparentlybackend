@@ -1,5 +1,5 @@
 const Revenue = require("../models/Revenue");
-
+const mongoose = require("mongoose");
 exports.getAllRevenues = async (req, res) => {
   try {
     const data = await Revenue.find();

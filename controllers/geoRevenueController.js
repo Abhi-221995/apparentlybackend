@@ -1,5 +1,5 @@
 const GeoRevenue = require("../models/GeoRevenue");
-
+const mongoose = require("mongoose");
 exports.getAllGeoRevenues = async (req, res) => {
   try {
     const data = await GeoRevenue.find();
